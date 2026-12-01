@@ -15,7 +15,7 @@ For Videos, see: <https://www.youtube.com/c/MikrocontrollerProjekte>.
 * System Workbench for STM32: free IDE on Windows (SW4STM32)
 
 
-<br>**Downloads:**
+<br>**latest Downloads:**
 * <b>Project:</b>   Motor Driver Lib and sample project for free IDE on Windows (SW4STM32)
 * <b>Firmware:</b>   YouTube Demonstration Project
 
@@ -27,7 +27,7 @@ For Videos, see: <https://www.youtube.com/c/MikrocontrollerProjekte>.
 
 
 <br>
-<br>
+<br>  
 <br>
 
 [![YouTube Video](http://img.youtube.com/vi/nMYz8nkICx8/0.jpg)](https://youtu.be/nMYz8nkICx8 "STM32F7 Dual Motor Driver Shield Arduino")
